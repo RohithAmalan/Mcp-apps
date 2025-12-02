@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Employee Manager</h1>
+      <p>Simple CRUD application using HTML, CSS, JavaScript, and Python REST API.</p>
+    </header>
+
+    <main>
+      <!-- Employee Form -->
+      <section class="card form-card">
+        <h2 id="form-title">Add Employee</h2>
+        <form id="employee-form">
+          <input type="hidden" id="emp-id">
+
+          <div class="form-group">
+            <label for="emp-name">Name</label>
+            <input type="text" id="emp-name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="emp-email">Email</label>
+            <input type="email" id="emp-email" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="emp-role">Role</label>
+              <input type="text" id="emp-role" required>
+            </div>
+            <div class="form-group">
+              <label for="emp-salary">Salary</label>
+              <input type="number" id="emp-salary" step="0.01" required>
+            </div>
+          </div>
+
+          <div class="button-row">
+            <button type="submit" class="btn primary">Save</button>
+            <button type="button" id="cancel-edit" class="btn secondary hidden">Cancel</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Employee Table -->
+      <section class="card table-card">
+        <div class="table-header">
+          <h2>Employees</h2>
+          <button id="refresh-btn" class="btn small">Refresh</button>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Salary</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="employee-tbody">
+              <!-- Filled by JavaScript -->
+            </tbody>
+          </table>
+        </div>
+
+        <p id="status-text" class="status-text"></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

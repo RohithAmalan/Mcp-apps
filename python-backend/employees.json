@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi Kumar",
+    "email": "ravi@example.com",
+    "role": "Developer",
+    "salary": 45000.0
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "email": "priya@example.com",
+    "role": "Tester",
+    "salary": 40000.0
+  },
+  {
+    "id": 3,
+    "name": "ranjith ",
+    "email": "branjithkumar6@gmail.com",
+    "role": "student",
+    "salary": 0.0
+  }
+]

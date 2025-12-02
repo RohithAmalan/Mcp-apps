@@ -1,0 +1,17 @@
+# Python
+python-backend/venv/
+python-backend/__pycache__/
+*.pyc
+
+# Node
+node-backend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
