@@ -1,6 +1,6 @@
 // Backend URL (Python FastAPI)
-//const API_BASE_URL = "http://127.0.0.1:8000"; // using python
-const API_BASE_URL = "http://localhost:3000";   //using nodejs
+const API_BASE_URL = "http://127.0.0.1:8000"; // using python
+//const API_BASE_URL = "http://localhost:3000";   //using nodejs
 
 
 const form = document.getElementById("employee-form");
