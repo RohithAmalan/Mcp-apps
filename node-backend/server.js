@@ -58,8 +58,14 @@ app.get("/employees/:id", (req, res) => {
 app.post("/employees", (req, res) => {
   const employee = req.body;
 
-  if (employees.find(e => e.id === employee.id)) {
-    return res.status(400).json({ detail: "Employee ID already exists" });
+  if (employee.id) {
+    if (employees.find(e => e.id === employee.id)) {
+      return res.status(400).json({ detail: "Employee ID already exists" });
+    }
+  } else {
+    // Auto-generate ID
+    const maxId = employees.reduce((max, emp) => (emp.id > max ? emp.id : max), 0);
+    employee.id = maxId + 1;
   }
 
   employees.push(employee);
